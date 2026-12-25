@@ -14,10 +14,10 @@ public class CompatibilitySetup {
      * v1_13_R3
      * </pre>
      *
-     * @return the server version as string
+     * @return the server version as string. And for newer versions remove the - after the R
      */
     public String getVersionAsString() {
-        return MinecraftVersions.getCurrent().toProtocolString();
+        return MinecraftVersions.getCurrent().toProtocolString().replace("R-", "R");
     }
 
     /**
